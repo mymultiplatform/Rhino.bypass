@@ -1,0 +1,16 @@
+Stand verticaly a 2D plan in rhino using command set:
+
+Rotate3D
+0,0,0
+100,0,0
+90
+
+
+or
+
+
+SelAll
+Rotate3D
+0,0,0
+100,0,0
+90
